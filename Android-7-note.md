@@ -1,0 +1,1 @@
+android 7 trở xuống cần code runOnUiTheard{someView....}
